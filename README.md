@@ -1,19 +1,15 @@
-# Todo FC: Live Football Scores, Fixtures, Lineups, Standings & Transfer News
+<img width="1024" height="500" alt="Todofc banner" src="https://github.com/user-attachments/assets/acd90e4f-bbcb-4e0c-826a-92c575b733fd" /># Todo FC: Live Football Scores, Fixtures, Lineups, Standings & Transfer News
 
 **Todo FC** is a football app for live scores, today's fixtures, lineups, goal alerts, league tables and transfer news, all in one fast, dark-themed design.
 
 [**Download Todo FC APP**](https://github.com/WireonwebLabs/Todo-FC-Live-Football-Scores-Fixtures-Lineups-Standings-Transfer-News/releases/latest)
 
- <!--
+ 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/83a712aa-bee3-43b3-8dd5-d94e66fe9b89" width="100%" alt="Vehox AI car scanner and vehicle identifier app banner">
-  <img src="https://github.com/user-attachments/assets/ae7b919d-6893-4b3a-8107-9c1de4a66fde" width="230" alt="Vehox AI car identifier app - screenshot 1">
-  <img src="https://github.com/user-attachments/assets/63abfb48-0a86-4c12-a37a-cb3079912c41" width="230" alt="Vehox AI car identifier app - screenshot 2">
-  <img src="https://github.com/user-attachments/assets/63e76073-4ad7-45e3-a44a-84d4814ed3d4" width="230" alt="Vehox AI car identifier app - screenshot 3">
-  <img src="https://github.com/user-attachments/assets/8ef24da9-14c7-482a-8f05-47c0d5a31898" width="230" alt="Vehox AI car identifier app - screenshot 4">
-  <img src="https://github.com/user-attachments/assets/6b454390-c92e-41d6-a20a-3ab5daa0e771" width="230" alt="Vehox AI car identifier app - screenshot 5">
+  <img src="https://github.com/user-attachments/assets/9246fdfb-f0bd-4c9d-a6d9-a19a6135611b" width="100%" alt="Vehox AI car scanner and vehicle identifier app banner">
+ 
 </p>
--->
+
 
 ## Features
 
