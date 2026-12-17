@@ -1,4 +1,4 @@
-<img width="1080" height="1920" alt="6" src="https://github.com/user-attachments/assets/ccc02b98-32c7-4daf-a2fa-e811dee7d358" /># Todo FC: Live Football Scores, Fixtures, Lineups, Standings & Transfer News
+# Todo FC: Live Football Scores, Fixtures, Lineups, Standings & Transfer News
 
 **Todo FC** is a football app for live scores, today's fixtures, lineups, goal alerts, league tables and transfer news, all in one fast, dark-themed design.
 
